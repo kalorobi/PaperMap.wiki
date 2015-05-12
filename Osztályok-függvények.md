@@ -31,4 +31,4 @@ A letöltést a **_downloadTiles(dir, downloadArea)_** függvény hívásával i
 > `dwMap = DownloadMap(map)`  
 > `dwMap.DownloadTiles(dir, dwArea)`   
 
-...
+A downloadTiles függvény az összeállítást is elvégzi. Az dir paraméterben átadott könyvtárba menti az összeállított képet (map.png).
