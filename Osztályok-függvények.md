@@ -1,6 +1,6 @@
 ## Osztályok
 
-**downloadMap.py**
+###**downloadMap.py**
 
 * **_class Position(lat, lon)_**   
 GPS pozíció tárolására alkalmas osztály (struktúra). A DownloadArea várja bemenő paraméterként.   
@@ -10,9 +10,9 @@ lon: float típusú, koordináta pl.: 20.07573
 > `poz1 = Position(47.38488, 20.07573)`   
 
 * **_class DownloadArea(position1, position2, zoom)_**   
-Letöltendő területet határozza meg. A terült két pontját várja bemenő paraméterként, valamint a zoom szintet (ez a csemékre történő átkonvertáláshoz kell)   
+Letöltendő területet határozza meg. A terült két pontját várja bemenő paraméterként, valamint a zoom szintet (ez a csempékre történő átkonvertáláshoz kell)   
 position1: Position() típusú, a letöltendő terület valamely sarka   
-position2: Position() típusú, a letöltendő terület másiksarka, úgy hogy a két pont egyértelműen meghatározza a területet.   
+position2: Position() típusú, a letöltendő terület másik sarka, úgy hogy a két pont egyértelműen meghatározza a területet.   
 
 > `poz1 = Position(47.38488, 20.07573)`   
 > `poz2 = Position(47.35834, 20.10925)`  
@@ -31,4 +31,8 @@ A letöltést a **_downloadTiles(dir, downloadArea)_** függvény hívásával i
 > `dwMap = DownloadMap(map)`  
 > `dwMap.DownloadTiles(dir, dwArea)`   
 
-A downloadTiles függvény az összeállítást is elvégzi. Az dir paraméterben átadott könyvtárba menti az összeállított képet (map.png).
+###**createMap.py**   
+A letöltött csempékből a térképet állítja össze.
+* **_class CreateMap(dir, downloadArea)_**  
+dir: a letöltött csempék könyvtára, ide fogja a kész térképet is menteni map.png néven
+downloadArea: paper típusú (paper a downloadArea osztály leszármaztatottja) 
