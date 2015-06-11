@@ -35,4 +35,4 @@ A letöltést a **_downloadTiles(dir, downloadArea)_** függvény hívásával i
 A letöltött csempékből a térképet állítja össze.
 * **_class CreateMap(dir, downloadArea)_**  
 dir: a letöltött csempék könyvtára, ide fogja a kész térképet is menteni map.png néven
-downloadArea: paper típusú (paper a downloadArea osztály leszármaztatottja) 
+downloadArea: lehet DownloadArea, Paper és DownloadTileArea típusú. _DownloadArea_ típusnál a GPS koordináták által meghatározott területet tölti le. _Paper_ típusnál a GPS koordináták által meghatározott területet kiegészíti, úgy hogy az oldalak aránya a szabványos papírméretnek megfelejen 1:1,414
